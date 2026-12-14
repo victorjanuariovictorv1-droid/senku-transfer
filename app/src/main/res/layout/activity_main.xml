@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/txtStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:paddingBottom="24dp"
+        android:text="A verificar estado..." />
+
+    <Button
+        android:id="@+id/btnAcessibilidade"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ativar Servico de Acessibilidade" />
+
+    <Button
+        android:id="@+id/btnPermissaoChamada"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Permitir Ligacoes (CALL_PHONE)" />
+
+</LinearLayout>

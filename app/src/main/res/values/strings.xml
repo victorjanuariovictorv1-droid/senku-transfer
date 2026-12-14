@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Senku Transfer</string>
+    <string name="accessibility_service_description">Automatiza a transferencia de megas M-Pesa via USSD para o Senku Bot.</string>
+</resources>
